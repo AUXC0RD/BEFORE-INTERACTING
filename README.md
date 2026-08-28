@@ -1,2 +1,2 @@
 # BEFORE-INTERACTING
-Might rework strawpage later, I'm extremely lazy
+Don't really know how github works well so please check out my strawpage in bio
